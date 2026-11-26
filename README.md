@@ -9,3 +9,7 @@
 3. Перезапусти лаунчер.
 
 Ссылка на оригинальный лаунчер: https://github.com/Egorrko/freakrating-client
+
+
+---
+Создано при участии OpenCode.
