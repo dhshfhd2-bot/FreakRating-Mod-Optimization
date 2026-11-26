@@ -1,11 +1,14 @@
-# Мод оптимизации для FreakRating
+# Мод: оптимизация
 
-Предзагружает чанки карты, чтобы она открывалась быстрее. Не меняет разрешение и графику.
+Что делает: греет кэш чанков карты, чтобы карта открывалась быстрее.
 
-## Установка
+## Как поставить
 
-1. Установи чистый лаунчер: https://github.com/dhshfhd2-bot/FreakRating-Launcher
-2. Скопируй файл `mods/optimization.js` в папку `mods` рядом с `FreakRating.exe`.
-3. Перезапусти лаунчер.
+1. Скачай файл `mods/optimization.js` (кнопка Download raw / скачать файл).
+2. Положи его в папку `mods` рядом со `start.bat` вашего клиента:
+   ```
+   FreakRating-Client-Mods\mods\optimization.js
+   ```
+3. Перезапусти `start.bat`.
 
-Ссылка на оригинальный лаунчер: https://github.com/Egorrko/freakrating-client
+Чтобы удалить — удали `optimization.js` из папки `mods`.
